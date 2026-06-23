@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Employee</title>
+    <style>
+        body { font-family: Arial; background:url("https://png.pngtree.com/background/20230611/original/pngtree-vibrant-backgrounds-free-wallpaper-with-abstract-colors-and-flowers-picture-image_3171154.jpg") no-repeat;
+        background-size:cover;
+         }
+        .container { max-width: 500px; margin: 50px auto; background:transparent; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);  margin-top:200px;}
+        h1 { text-align: center; color: #333; margin-bottom: 30px; }
+        form label { display: block; margin: 10px 0 5px; }
+        form input { width: 100%; padding: 10px; margin-bottom: 20px; border-radius: 5px; border: 1px solid #ccc; }
+        form input[type="submit"] { background-color: #dc3545; color: white; border: none; cursor: pointer; }
+        form input[type="submit"]:hover { background-color: #c82333; }
+        .back-btn { display: inline-block; margin-top: 20px; text-decoration: none; padding: 10px 20px; background: #6c757d; color: white; border-radius: 5px; }
+        .back-btn:hover { background: #5a6268; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="color:white">Delete Employee by ID</h1>
+        <form action="delete_employee" method="post">
+            <label>Employee ID:</label>
+            <input type="text" name="empid" required>
+            <input type="submit" value="Delete Employee">
+        </form>
+        
+    </div>
+</body>
+</html>

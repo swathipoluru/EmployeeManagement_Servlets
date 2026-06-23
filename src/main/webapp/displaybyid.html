@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Display Employee by ID</title>
+    <style>
+        body { font-family: Arial; background: url("https://png.pngtree.com/background/20230416/original/pngtree-website-technology-line-dark-background-picture-image_2443641.jpg") no-repeat; background-size:cover; }
+        .container { max-width: 500px; margin: 50px auto; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);  margin-top:200px;}
+        h1 { text-align: center; color: #333; margin-bottom: 30px; }
+        form label { display: block; margin: 10px 0 5px; }
+        form input { width: 100%; padding: 10px; margin-bottom: 20px; border-radius: 5px; border: 1px solid #ccc; }
+        form input[type="submit"] { background-color: #007BFF; color: white; border: none; cursor: pointer; }
+        form input[type="submit"]:hover { background-color: #0056b3; }
+        .back-btn { display: inline-block; margin-top: 20px; text-decoration: none; padding: 10px 20px; background: #6c757d; color: white; border-radius: 5px; }
+        .back-btn:hover { background: #5a6268; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Display Employee by ID</h1>
+        <form action="display_id" method="post">
+            <label>Employee ID:</label>
+            <input type="text" name="empid" required>
+            <input type="submit" value="Display Employee">
+        </form>
+       
+    </div>
+</body>
+</html>

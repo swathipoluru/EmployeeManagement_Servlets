@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Display All Employees</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url("https://static.vecteezy.com/system/resources/previews/021/909/649/non_2x/abstract-white-blue-and-black-gradient-background-background-for-your-presentation-banner-graphic-design-poster-wallpaper-blurred-image-creative-concept-free-photo.jpg") no-repeat;
+            background-size:cover;
+            padding: 40px;
+            text-align: center;
+        }
+        h2 {
+            color: #333;
+        }
+        form {
+            margin-bottom: 20px;
+        }
+        button, .home-btn {
+            padding: 10px 20px;
+            background: #17a2b8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        button:hover {
+            background: #117a8b;
+        }
+        .home-btn {
+            background: #007bff;
+            margin-top: 20px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .home-btn:hover {
+            background: #0056b3;
+        }
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0px 0px 10px #aaa;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background: #007bff;
+            color: white;
+        }
+        #ram1{
+        padding-top:150px;
+        }
+    </style>
+</head>
+<body>
+   <div id="ram1">
+    <h2>View All Students</h2>
+
+    <!-- Button to fetch students -->
+    <form action="display_employee" method="post">
+        <button type="submit">Show Students</button>
+    </form>
+
+    <!-- Return to Home Button -->
+    <a href="index.html" class="home-btn">🏠 Return to Home Page</a>
+</div>
+   
+</body>
+</html>
